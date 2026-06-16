@@ -1,16 +1,16 @@
 
-I am currently a Ph.D. student at the School of Mathematical Sciences. I'd be hapyy to make friends with you and discuss math together. You can reach me by Email or QQ.
+欢迎使用这个个人主页模板。请把下面内容替换成你自己的信息。
 
-#### Email  
-hengz@mail.ustc.edu.cn
+#### 自我介绍 / About
+- 当前身份：例如“软件工程师 / 在读研究生 / 求职中”
+- 方向关键词：例如“前端、后端、AI、数据分析”
+- 一句话介绍：例如“专注于构建稳定且易维护的产品”
 
-#### QQ
-2501260820
+#### 联系方式 / Contact
+- Email: your-email@example.com
+- GitHub: https://github.com/your-username
+- LinkedIn / 微信 / 其他：可按需补充
 
-#### Research Interests  
-My current research interests lie in topics from discrete geometric and discrete analysis. There are five kinds of problems which I am particularly interested in:
- 1. Problems guided by ideas from Riemannian geometry and global analysis.
- 2. Problems concerned in graph theory or theoretical computer science which may be attacked by geometric analysis methods.
- 3. (Harmonic; Nonlinear) analysis methods/results that can guide the investigation of new phenomena in discrete spaces.
- 4. Discrete (geometry; analysis) methods/results that can guide the investigation of new phenomena in continuous spaces.
- 5. Periodic Schrödinger operator and quasiperiodic Schrödinger operator on lattice.
+#### 可选补充 / Optional
+- 技术栈：例如“JavaScript / TypeScript / Python / Go”
+- 兴趣方向：例如“开源、系统设计、性能优化”
